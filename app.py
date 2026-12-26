@@ -326,7 +326,7 @@ with map_col:  # Наполняем левую колонку.
                 style_function=lambda _: {"color": "#253b80", "weight": 4, "fill": False},  # Синий контур без заливки.
                 interactive=False,  # Сохраняем подсказки основного слоя.
             ).add_to(m)  # Добавляем контуры на карту.
-folium.LayerControl().add_to(m)  # Переключатель слоёв.
+        folium.LayerControl().add_to(m)  # Переключатель слоёв.
         west, south, east, north = results_geo.total_bounds  # Получаем границы гексагонального слоя.
         m.fit_bounds([[south, west], [north, east]], padding=(30, 30), max_zoom=15)  # Подбираем масштаб под результат и оставляем поля по краям.
 
