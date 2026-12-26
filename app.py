@@ -337,7 +337,7 @@ with map_col:  # Наполняем левую колонку.
         key="map",  # Ключ для доступа к событиям компонента.
         center=None if has_results else st.session_state.map_center,  # Без результата восстанавливаем сохранённый центр.
         zoom=None if has_results else st.session_state.map_zoom,  # Без результата восстанавливаем сохранённый масштаб.
-        returned_objects=["all_drawings", "center", "zoom"],  # Читаем только события, связанные с областью и видом карты.
+        returned_objects=["all_drawings"],  # Читаем только события, связанные с областью и видом карты.
         on_change=save_map_selection,  # Передаём события в обработчик выбора области.
     )
 
