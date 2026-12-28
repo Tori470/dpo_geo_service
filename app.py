@@ -237,8 +237,8 @@ with map_col:  # Наполняем левую колонку.
     )
     folium.TileLayer(  # Подключаем растровую топографическую подложку.
         tiles="https://services.arcgisonline.com/ArcGIS/rest/services/World_Topo_Map/MapServer/tile/{z}/{y}/{x}",  # В адресе Esri индекс строки стоит перед индексом столбца.
-        name="Esri World Topographic Map",  # Название базовой карты в списке слоёв.
-        attr="Esri World Topographic Map",  # Служебная подпись слоя для Folium.
+        name="OpenStreetMap",  # Название базовой карты в списке слоёв.
+        attr="OpenStreetMap",  # Служебная подпись слоя для Folium.
         max_zoom=19,  # Верхний уровень приближения подложки.
         no_wrap=True,  # Не повторяем растровую подложку за линией перемены дат.
     ).add_to(m)  # Присоединяем базовую подложку к карте.
